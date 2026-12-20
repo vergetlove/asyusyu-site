@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d20">
+  <title>Для Асюсю ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="top">
+      <span class="eyebrow">МАЛЕНЬКИЙ МИР ДЛЯ ТЕБЯ</span>
+      <button class="edit-trigger" id="editOpen" aria-label="Открыть редактирование">✦</button>
+    </header>
+
+    <section class="intro" id="home">
+      <div class="moon">☾</div>
+      <p class="tiny">эй, Асюсю...</p>
+      <h1>Это всё <em>для тебя</em></h1>
+      <p class="lead" id="introText">Я хотел сделать для тебя что-то маленькое, но особенное.<br>Выбирай, какой момент сегодня откроем 💗</p>
+      <div class="choice-grid">
+        <button class="choice birthday" data-page="birthday">
+          <span class="choice-icon">🎂</span>
+          <span class="choice-title">Твой день рождения</span>
+          <span class="choice-date" id="birthdayDate">13.10</span>
+          <span class="choice-hint">нажми сюда, именинница →</span>
+        </button>
+        <button class="choice anniversary" data-page="anniversary">
+          <span class="choice-icon">♡</span>
+          <span class="choice-title">Наша годовщина</span>
+          <span class="choice-date" id="anniversaryDate">20.11.2023</span>
+          <span class="choice-hint">история нас двоих →</span>
+        </button>
+      </div>
+      <p class="bottom-note">сделано одним человеком, который очень тебя любит</p>
+    </section>
+
+    <section class="message-page hidden" id="birthday">
+      <button class="back" data-page="home">← назад</button>
+      <div class="page-symbol">🎂</div>
+      <p class="tiny">сегодня весь свет — для тебя</p>
+      <h2>С днём рождения,<br><em>моя Асюсю!</em></h2>
+      <div class="photo-frame" id="birthdayPhotoFrame"><div class="photo-placeholder">♡<small>здесь будет наше фото</small></div></div>
+      <article class="letter">
+        <p id="birthdayMessage">Асюсю, пусть даже с небольшим опозданием, я хочу ещё раз поздравить тебя с днём рождения — 13 октября. ❤️
+
+Я желаю тебе побольше поводов улыбаться, спокойствия внутри, исполнения самых заветных желаний и людей рядом, с которыми можно быть собой.
+
+Ты очень важный для меня человек. Надеюсь, впереди у тебя будет много счастливых дней, а я постараюсь сделать некоторые из них ещё счастливее. Люблю тебя.</p>
+      </article>
+      <p class="signature" id="birthdaySign">Обнимаю крепко. Твой человек ❤️</p>
+      <button class="soft-button" data-page="home">вернуться к нашим моментам</button>
+    </section>
+
+    <section class="message-page hidden" id="anniversary">
+      <button class="back" data-page="home">← назад</button>
+      <div class="page-symbol">🌙</div>
+      <p class="tiny">с того самого дня</p>
+      <h2>Наша маленькая<br><em>вечная история</em></h2>
+      <div class="date-stamp" id="anniversaryStamp">20 · 11 · 2023</div>
+      <div class="counter-card">
+        <p class="counter-caption">и всё это время мы вместе уже</p>
+        <div class="counter-main"><span id="daysTogether">—</span><small>дней</small></div>
+        <div class="counter-units">
+          <div><strong id="hoursTogether">—</strong><span>часов</span></div>
+          <div><strong id="minutesTogether">—</strong><span>минут</span></div>
+          <div><strong id="secondsTogether">—</strong><span>секунд</span></div>
+        </div>
+        <p class="counter-foot">каждая секунда — часть нашей истории ♡</p>
+      </div>
+      <div class="photo-frame" id="anniversaryPhotoFrame"><div class="photo-placeholder">♡<small>здесь будет наше фото</small></div></div>
+      <article class="letter">
+        <p id="anniversaryMessage">20.11.2023 — день, с которого началась наша история. И я правда рад, что однажды всё сложилось именно так.
+
+За это время у нас появились свои моменты, шутки, воспоминания и маленькие вещи, которые понятны только нам. Я не знаю, что приготовило будущее, но точно знаю, что хочу встречать его рядом с тобой.
+
+Спасибо, что ты есть в моей жизни, Асюсю. Я выбираю тебя — снова и снова. ❤️</p>
+      </article>
+      <p class="signature" id="anniversarySign">Ты — моё любимое совпадение.</p>
+      <button class="soft-button" data-page="home">вернуться к нашим моментам</button>
+    </section>
+
+    <footer>made with ♡ just for you</footer>
+  </main>
+
+  <div class="modal hidden" id="loginModal">
+    <div class="editor login-box">
+      <button class="close" id="loginClose">×</button>
+      <p class="tiny">ТОЛЬКО ДЛЯ ТЕБЯ</p>
+      <h3>Вход в мастерскую 🔐</h3>
+      <p class="editor-help">Войди под своей учётной записью, чтобы менять сайт с любого устройства.</p>
+      <label>Email<input id="adminEmail" type="email" autocomplete="username" placeholder="Твой email"></label>
+      <label>Пароль<input id="adminPassword" type="password" autocomplete="current-password" placeholder="Пароль"></label>
+      <p class="login-error" id="loginError"></p>
+      <button class="save-button" id="loginButton">Войти ❤️</button>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="editorModal">
+    <div class="editor">
+      <button class="close" id="editClose">×</button>
+      <button class="logout-button" id="logoutButton">Выйти</button>
+      <p class="tiny">ТВОЯ МАЛЕНЬКАЯ МАСТЕРСКАЯ</p>
+      <h3>Редактирование ✦</h3>
+      <p class="editor-help">Изменения сохраняются в этом браузере на этом устройстве. Фото выбираются с компьютера или телефона.</p>
+      <label>Текст на главной<textarea id="introTextInput" rows="2"></textarea></label>
+      <div class="editor-columns">
+        <div>
+          <h4>🎂 День рождения</h4>
+          <label>Дата<input id="birthdayDateInput"></label>
+          <label>Поздравление<textarea id="birthdayMessageInput" rows="8"></textarea></label>
+          <label>Подпись<input id="birthdaySignInput"></label>
+          <label>Фотография<input id="birthdayPhotoInput" type="file" accept="image/*"></label>
+          <button class="remove-photo" data-remove="birthday">Убрать фото</button>
+        </div>
+        <div>
+          <h4>♡ Годовщина</h4>
+          <label>Дата<input id="anniversaryDateInput"></label>
+          <label>Послание<textarea id="anniversaryMessageInput" rows="8"></textarea></label>
+          <label>Подпись<input id="anniversarySignInput"></label>
+          <label>Фотография<input id="anniversaryPhotoInput" type="file" accept="image/*"></label>
+          <button class="remove-photo" data-remove="anniversary">Убрать фото</button>
+        </div>
+      </div>
+      <div class="editor-actions">
+        <button class="soft-button" id="resetEditor">Сбросить изменения</button>
+        <button class="save-button" id="saveEditor">Сохранить ❤️</button>
+      </div>
+      <p class="tiny privacy-note">Важно: это простая личная панель без настоящего пароля. Не добавляй сюда секретные данные. Изменения не синхронизируются между разными устройствами.</p>
+    </div>
+  </div>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
